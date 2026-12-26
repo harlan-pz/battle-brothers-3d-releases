@@ -3,11 +3,10 @@
 按 V 在原版棋盘和 3D 战场间切换。自由拉近镜头看盾墙交锋，或为队员绑定二次元模型、声线与立绘。  
 Press V to switch between the classic board and a 3D battlefield. Zoom in on your shield wall or give individual mercenaries anime models, voices and portraits.
 
-> [!WARNING]
-> **安全提示 / Security notice · 1.9.28**  
-> Nexus Mods 已隔离此版本。上传时，VirusTotal 有 4/57 个检测引擎告警，原因尚未查明。这里的 ZIP 与被隔离的文件内容相同，未确认安全，建议先等待复核。请勿关闭安全软件或跳过系统警告。  
-> Nexus Mods quarantined this version. At upload, 4 of 57 VirusTotal engines flagged it. The cause is unresolved. This ZIP is identical to the quarantined file. We recommend waiting for review. Do not disable security software or bypass warnings.  
-> [VirusTotal 检测报告 / Scan report](https://www.virustotal.com/gui/file/fe26fbaff3ac89989faa4b976f6745f2ab74047c904a06683fd465390ec88e3c) · [Nexus Mods 文件状态 / File status](https://www.nexusmods.com/battlebrothers/mods/1380?tab=files)
+当前版本被 Nexus Mods 自动安全检查隔离，具体原因尚待核实。GitHub 提供版本说明及文件校验信息。  
+This release was quarantined by Nexus Mods’ automated security checks. The exact cause remains unconfirmed. Release notes and checksums are available on GitHub.
+
+[扫描报告 / Scan report](https://www.virustotal.com/gui/file/fe26fbaff3ac89989faa4b976f6745f2ab74047c904a06683fd465390ec88e3c) · [Nexus Mods 文件状态 / File status](https://www.nexusmods.com/battlebrothers/mods/1380?tab=files)
 
 [最新版本 / Latest release](https://github.com/harlan-pz/battle-brothers-3d-releases/releases/latest) · [历史版本 / All releases](https://github.com/harlan-pz/battle-brothers-3d-releases/releases) · [Nexus Mods](https://www.nexusmods.com/battlebrothers/mods/1380)
 
